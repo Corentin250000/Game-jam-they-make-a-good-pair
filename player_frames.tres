@@ -1,6 +1,6 @@
-[gd_resource type="SpriteFrames" load_steps=26 format=3]
+[gd_resource type="SpriteFrames" format=3 uid="uid://dk6t2nwq46o5v"]
 
-[ext_resource type="Texture2D" path="res://assets/characters/Small-8-Direction-Characters_by_AxulArt.png" id="1_sheet"]
+[ext_resource type="Texture2D" uid="uid://b7pvys1mkkdnm" path="res://assets/characters/Small-8-Direction-Characters_by_AxulArt.png" id="1_sheet"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_down"]
 atlas = ExtResource("1_sheet")
@@ -110,7 +110,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_down_3")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk_down",
 "speed": 7.0
 }, {
@@ -124,7 +124,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_down_left_3")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk_down_left",
 "speed": 7.0
 }, {
@@ -138,7 +138,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_down_right_3")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk_down_right",
 "speed": 7.0
 }, {
@@ -152,7 +152,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_left_3")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk_left",
 "speed": 7.0
 }, {
@@ -166,7 +166,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_right_3")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk_right",
 "speed": 7.0
 }, {
@@ -180,7 +180,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_up_3")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk_up",
 "speed": 7.0
 }, {
@@ -194,7 +194,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_up_left_3")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk_up_left",
 "speed": 7.0
 }, {
@@ -208,7 +208,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_up_right_3")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk_up_right",
 "speed": 7.0
 }]
