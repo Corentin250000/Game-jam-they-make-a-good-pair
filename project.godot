@@ -11,9 +11,14 @@ config_version=5
 [application]
 
 config/name="Game jam"
-run/main_scene="uid://d0rrg6qgwvpe5"
+run/main_scene="res://world.tscn"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+GameState="*res://game_state.gd"
+AudioManager="*res://audio_manager.gd"
 
 [display]
 

@@ -11,6 +11,7 @@ var target_position: Vector2
 var is_moving := false
 
 func _ready() -> void:
+	add_to_group("player")
 	target_position = global_position
 	animated_sprite.stop()
 
@@ -33,7 +34,6 @@ func _process(delta: float) -> void:
 	var walk_animation := _get_walk_animation(direction)
 	if animated_sprite.animation != walk_animation or not animated_sprite.is_playing():
 		animated_sprite.play(walk_animation)
-
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
